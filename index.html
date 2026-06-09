@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abegail C. Tacogue | Cosmic Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Starfield Canvas -->
+    <canvas id="starfield"></canvas>
+
+    <!-- Shooting Stars Layer -->
+    <div class="shooting-stars">
+        <span class="shooting-star"></span>
+        <span class="shooting-star"></span>
+        <span class="shooting-star"></span>
+        <span class="shooting-star"></span>
+        <span class="shooting-star"></span>
+    </div>
+
+    <!-- Floating Planets Background -->
+    <div class="cosmic-bg">
+        <div class="planet planet-1"></div>
+        <div class="planet planet-2"></div>
+        <div class="planet planet-3"></div>
+        <div class="planet planet-4"></div>
+        <div class="nebula nebula-1"></div>
+        <div class="nebula nebula-2"></div>
+    </div>
+
+    <!-- Flying Spaceship -->
+    <div class="spaceship-container">
+        <div class="spaceship">
+            <div class="ship-body">
+                <div class="ship-window"></div>
+                <div class="ship-wing wing-left"></div>
+                <div class="ship-wing wing-right"></div>
+                <div class="ship-flame"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fas fa-rocket"></i></span>
+                <span class="logo-text">ABEGAIL.T</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-satellite"></i>
+                <span>Welcome to my Universe</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Hello, I'm</span>
+                <span class="title-name">Abegail C. Tacogue</span>
+            </h1>
+            <p class="hero-subtitle" id="typed-text"></p>
+            <p class="hero-description">
+                Crafting digital experiences across the cosmos of code.
+                Exploring infinite possibilities, one pixel at a time.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <span>Explore Projects</span>
+                    <i class="fas fa-rocket"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Contact Me</span>
+                    <i class="fas fa-paper-plane"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Orbiting Planet System -->
+        <div class="orbit-system">
+            <div class="orbit-center">
+                <div class="sun"></div>
+            </div>
+            <div class="orbit orbit-1">
+                <div class="orbit-planet"></div>
+            </div>
+            <div class="orbit orbit-2">
+                <div class="orbit-planet"></div>
+            </div>
+            <div class="orbit orbit-3">
+                <div class="orbit-planet"></div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about reveal">
+        <div class="section-header">
+            <span class="section-tag"><i class="fas fa-meteor"></i> About Me</span>
+            <h2 class="section-title">My Cosmic Journey</h2>
+        </div>
+
+        <div class="about-container">
+            <div class="about-image reveal-left">
+                <div class="image-frame">
+                    <div class="frame-glow"></div>
+                    <div class="profile-circle">
+                        <img src="img/1781026747543.JPG" alt="Abegail C. Tacogue">
+                    </div>
+                    <div class="orbit-ring ring-1"></div>
+                    <div class="orbit-ring ring-2"></div>
+                </div>
+            </div>
+
+            <div class="about-content reveal-right">
+                <h3>A Passionate Developer Navigating the Digital Galaxy</h3>
+                <p>
+                    Hi! I'm Abegail, a creative developer with a passion for building beautiful,
+                    functional, and user-centered digital experiences. Like an astronaut exploring
+                    uncharted galaxies, I love venturing into new technologies and frameworks.
+                </p>
+                <p>
+                    My mission is to transform innovative ideas into stunning realities through
+                    clean code, thoughtful design, and a touch of cosmic creativity.
+                </p>
+
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-code"></i></div>
+                        <div class="stat-number" data-target="5">0</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="stat-number" data-target="2">0</div>
+                        <div class="stat-label">Years Learning</div>
+                    </div>
+                </div>
+
+                <div class="skills">
+                    <h4>Stellar Skills</h4>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-name"><i class="fab fa-html5"></i> HTML5</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-name"><i class="fab fa-css3-alt"></i> CSS3</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-name"><i class="fab fa-js"></i> JavaScript</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-name"><i class="fab fa-react"></i> React</span>
+                                <span class="skill-percent">70%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-progress="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-name"><i class="fas fa-pen-ruler"></i> UI/UX Design</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-name"><i class="fab fa-figma"></i> Figma</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects reveal">
+        <div class="section-header">
+            <span class="section-tag"><i class="fas fa-satellite-dish"></i> Portfolio</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">A collection of missions I've launched into the digital cosmos</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card reveal-up">
+                <div class="project-image">
+                    <img src="img/KabayanSync promotional website.jpg" alt="KabayanSync">
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Web Development</span>
+                    <h3>KabayanSync</h3>
+                    <p>A promotional website connecting communities through modern web design.</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card reveal-up">
+                <div class="project-image">
+                    <img src="img/Hirer Dashboard.jpg" alt="Hirer Dashboard">
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Dashboard UI</span>
+                    <h3>Hirer Dashboard</h3>
+                    <p>An intuitive recruitment dashboard for managing applicants and job posts.</p>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>Dashboard</span>
+                        <span>UI/UX</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card reveal-up">
+                <div class="project-image">
+                    <img src="img/workingDashboard.png" alt="Working Dashboard">
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Admin Panel</span>
+                    <h3>Admin Dashboard</h3>
+                    <p>Comprehensive admin panel for tracking analytics and managing operations.</p>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>Analytics</span>
+                        <span>Charts</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card reveal-up">
+                <div class="project-image">
+                    <img src="img/Keto hotel.jpg" alt="Keto Hotel">
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Hospitality</span>
+                    <h3>Keto Hotel</h3>
+                    <p>Elegant hotel booking platform with seamless reservation experience.</p>
+                    <div class="project-tags">
+                        <span>Booking</span>
+                        <span>UI Design</span>
+                        <span>Responsive</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card reveal-up">
+                <div class="project-image">
+                    <img src="img/Coffee Shop.jpg" alt="Coffee Shop">
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">E-commerce</span>
+                    <h3>Coffee Shop</h3>
+                    <p>A warm, inviting coffee shop website with online ordering features.</p>
+                    <div class="project-tags">
+                        <span>E-commerce</span>
+                        <span>Design</span>
+                        <span>Branding</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact reveal">
+        <div class="section-header">
+            <span class="section-tag"><i class="fas fa-paper-plane"></i> Get in Touch</span>
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-subtitle">Let's launch something amazing together</p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info reveal-left">
+                <h3>Let's Connect Across the Galaxy</h3>
+                <p>Have a project in mind? Want to collaborate? Send me a transmission!</p>
+
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="info-text">
+                            <span class="info-label">Email</span>
+                            <span class="info-value">abegail.tacogue@email.com</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-phone"></i></div>
+                        <div class="info-text">
+                            <span class="info-label">Phone</span>
+                            <span class="info-value">+63 900 000 0000</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-text">
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Philippines</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <form class="contact-form reveal-right" id="contactForm">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Your Email</label>
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Subject</label>
+                    <input type="text" name="subject" placeholder="What's this about?" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">
+                    <span>Launch Message</span>
+                    <i class="fas fa-rocket"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-rocket"></i>
+                <span>ABEGAIL.T</span>
+            </div>
+            <p>&copy; 2026 Abegail C. Tacogue. Exploring the digital cosmos.</p>
+            <div class="footer-bottom">
+                <span>Made with <i class="fas fa-heart"></i> and stardust</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
